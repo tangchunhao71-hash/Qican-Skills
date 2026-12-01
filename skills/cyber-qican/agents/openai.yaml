@@ -1,4 +1,4 @@
 interface:
   display_name: "赛博祈蚕"
-  short_description: "从真实经验出发，陪你检验并形成判断"
-  default_prompt: "我有个还没想清楚的问题，陪我研究一下。"
+  short_description: "陪你聊清还说不准的事，看见自己的判断依据，借知识换个角度想"
+  default_prompt: "用 $cyber-qican 陪我聊聊一件心里有感觉、还没说清楚的事。"
