@@ -88,6 +88,7 @@ export function singleFile(files) {
     ['references/reasoning.md','本文件的「判断遇到困难时」'],
     ['references/examples.md','本文件的「判断依据与例子」'],
     ['references/public-perspectives.md','本文件的「按需研究祈蚕的公开观点」'],
+    ['references/short-posts.md','本文件的「深聊里的原创短推」'],
   ]);
   let body = readBody(text('SKILL.md'));
   for (const [file,label] of embedded) body = body.replaceAll('\x60'+file+'\x60',label);

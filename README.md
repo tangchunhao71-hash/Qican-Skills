@@ -1,6 +1,6 @@
 # Qican-Skills · 祈蚕的 Skills 合集
 
-有个问题还说不清，可以用「赛博祈蚕」一起想。已经有想法、选题卡或稿件，可以用「文章流程」从当前阶段继续。有正文或 Markdown 剪藏，可以用「引用图解」做一张手机可读的图。在赛博祈蚕里，你可以从半句话开始，借经验和知识看清自己凭什么下判断。文章流程使用 [文章规则镜像 v0.37](skills/cyber-qican/references/confirmed-rules-mirror.md)（主分支源码；固定版本安装及 Release 以各自发行记录为准）。
+有个问题还说不清，可以用「赛博祈蚕」一起想。已经有想法、选题卡或稿件，可以用「文章流程」从当前阶段继续。有正文或 Markdown 剪藏，可以用「引用图解」做一张手机可读的图。在赛博祈蚕里，你可以从半句话开始，借经验和知识看清自己凭什么下判断。深聊里出现适宜公开的原创发现时，它会顺手附一条可复制的短推，有相关、可核实的公开材料时也一并附上。文章流程使用 [文章规则镜像 v0.37](skills/cyber-qican/references/confirmed-rules-mirror.md)（主分支源码；固定版本安装及 Release 以各自发行记录为准）。
 
 > 我试了很多学习方法，但真正做事时还是反复卡在同一步。先陪我想一下。
 
@@ -20,26 +20,26 @@
 
 ### 安装到 Agent
 
-需要 Node.js 22.2 或更新版本，以及 npm 和 Git。以下以 Codex 为例，固定到 v0.8.0。
+需要 Node.js 22.2 或更新版本，以及 npm 和 Git。以下以 Codex 为例，固定到 v0.9.0。
 
 ```sh
 # 查看可用 Skill 和依赖
-npx github:tangchunhao71-hash/Qican-Skills#v0.8.0 --list
+npx github:tangchunhao71-hash/Qican-Skills#v0.9.0 --list
 
 # 只安装赛博祈蚕
-npx github:tangchunhao71-hash/Qican-Skills#v0.8.0 --target codex --skill cyber-qican
+npx github:tangchunhao71-hash/Qican-Skills#v0.9.0 --target codex --skill cyber-qican
 
 # 预览文章流程及其依赖
-npx github:tangchunhao71-hash/Qican-Skills#v0.8.0 --target codex --skill article-workflow --preview
+npx github:tangchunhao71-hash/Qican-Skills#v0.9.0 --target codex --skill article-workflow --preview
 
 # 只安装引用图解
-npx github:tangchunhao71-hash/Qican-Skills#v0.8.0 --target codex --skill quote-visuals
+npx github:tangchunhao71-hash/Qican-Skills#v0.9.0 --target codex --skill quote-visuals
 
 # 安装全部
-npx github:tangchunhao71-hash/Qican-Skills#v0.8.0 --target codex --all
+npx github:tangchunhao71-hash/Qican-Skills#v0.9.0 --target codex --all
 ```
 
-`--skill` 可重复。省略选择时默认全装。`--target` 可用 `codex`、`agents`、`claude-code` 或 `cursor`，也可用 `--dir "<技能目录>"`。安装前会显示计划。同名手动安装默认保留。非交互写入需要你显式指定目标和 `--yes`。GitHub 简写遇到 SSH 配置问题时可用 `npx git+https://github.com/tangchunhao71-hash/Qican-Skills.git#v0.8.0`。
+`--skill` 可重复。省略选择时默认全装。`--target` 可用 `codex`、`agents`、`claude-code` 或 `cursor`，也可用 `--dir "<技能目录>"`。安装前会显示计划。同名手动安装默认保留。非交互写入需要你显式指定目标和 `--yes`。GitHub 简写遇到 SSH 配置问题时可用 `npx git+https://github.com/tangchunhao71-hash/Qican-Skills.git#v0.9.0`。
 
 手动安装时，将所选 Skill 的目录放入宿主 Skills 目录。装文章流程时，把两个目录并排放置，保留相对引用。目录来自宿主文档，当前版本的实测范围见 [验证记录](examples/validation.md)。
 
